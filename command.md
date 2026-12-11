@@ -98,6 +98,7 @@ Read files, check against rules below. Output concise but comprehensive—sacrif
 - Links use `<a>`/`<Link>` (Cmd/Ctrl+click, middle-click support)
 - Deep-link all stateful UI (if uses `useState`, consider URL sync via nuqs or similar)
 - Destructive actions need confirmation modal or undo window—never immediate
+- Scroll anchor on resize must travel with the page: skip `position: fixed`/`sticky` candidates; restore by fraction for viewport-unit sections, by pixel offset for content-height sections
 
 ### Touch & Interaction
 
