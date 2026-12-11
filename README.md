@@ -25,6 +25,7 @@ Interfaces succeed because of hundreds of choices. This is a living, non-exhaust
 - **Overscroll behavior.** Set `overscroll-behavior: contain` intentionally e.g., in modals/drawers.
 - **Desktop rubber-banding.** To [suppress rubber-band bounce](https://x.com/witsdev/status/2105095515817861298), set [`overscroll-behavior: none`](https://developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior) on `<html>` inside `@media (pointer: fine)`. Keep page overscroll defaults on coarse-pointer devices to preserve mobile pull-to-refresh. [`pointer`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer) describes the primary input, so test hybrid touch devices separately. `none` also disables scroll chaining & native swipe navigation.
 - **Scroll positions persist.** Back/Forward restores prior scroll.
+- **Resize keeps your place.** When preserving scroll position across a resize, anchor to an element that moves with the page, not a fixed or sticky header, whose offset never changes. Restore viewport-unit sections by fraction and content-height sections by pixel offset.
 - **Autofocus for speed.** On desktop screens with a single primary input, autofocus. Rarely autofocus on mobile because the keyboard opening can cause layout shift.
 - **No dead zones.** If part of a control looks interactive, it should be interactive. Don’t leave users guessing where to interact.
 - **Deep-link everything.** Filters, tabs, pagination, expanded panels, anytime `useState` is used.

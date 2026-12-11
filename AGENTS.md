@@ -39,6 +39,7 @@ Concise rules for building accessible, fast, delightful UIs. Use MUST/SHOULD/NEV
 
 - MUST: URL reflects state (deep-link filters/tabs/pagination/expanded panels)
 - MUST: Back/Forward restores scroll position
+- SHOULD: When preserving scroll position across a resize, anchor to an element that scrolls with the page (not `position: fixed` or `sticky`, which sit at a constant offset and make the restore a no-op); restore by fraction for sections sized in viewport units, by pixel offset for sections sized by content
 - MUST: Links use `<a>`/`<Link>` for navigation (support Cmd/Ctrl/middle-click)
 - NEVER: Use `<div onClick>` for navigation
 
